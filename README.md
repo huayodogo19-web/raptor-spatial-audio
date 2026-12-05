@@ -57,3 +57,10 @@ Interfaz nativa offline de **Raptor Spatial Audio** en Android:
 
 ### Captura 5
 ![Raptor Spatial Audio - Captura 5](docs/screenshots/raptor-05.jpg)
+
+## Privacidad y aviso de Google Play Protect
+
+- **No es malware ni envia datos:** **Raptor Spatial Audio** funciona 100% en local, **no solicita el permiso `INTERNET`** y usa `android:allowBackup="false"`. No hay envio de datos a servidores externos ni telemetria.
+- **Codigo abierto y verificable:** el codigo fuente esta disponible bajo licencia **MIT** y cada release incluye su archivo `SHA256SUMS.txt` para validar la integridad del APK.
+- **Aviso de Google Play Protect:** al distribuirse como APK fuera de Google Play Store, Android y Play Protect pueden mostrar una advertencia generica de bloqueo o riesgo al instalarlo. Es un comportamiento habitual en APKs independientes; cada usuario es responsable de revisar el codigo/hash y decidir si desea instalarlo.
+
