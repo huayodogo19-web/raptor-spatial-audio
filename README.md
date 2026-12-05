@@ -31,3 +31,10 @@ sha256sum -c SHA256SUMS.txt
 Ajusta el volumen y la ganancia con precaucion para proteger tus oidos y audifonos. Consulta [DISCLAIMER.md](DISCLAIMER.md).
 
 Distribuido bajo licencia **MIT** ([LICENSE](LICENSE)) - tal cual (`AS IS`), sin garantias.
+
+## Apoyar el proyecto
+Si este software te resulta util y quieres apoyar su desarrollo independiente, puedes invitar un cafe en Ko-fi:
+
+- **Ko-fi:** [https://ko-fi.com/huaydog19](https://ko-fi.com/huaydog19)
+
+> Las donaciones son estrictamente voluntarias y no constituyen una compra comercial, soporte garantizado ni garantia adicional (ver [DISCLAIMER.md](DISCLAIMER.md)).
