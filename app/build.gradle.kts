@@ -20,8 +20,8 @@ android {
         applicationId = "dev.raptor.spatialaudio"
         minSdk = 28
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0.0-snapshot.1"
+        versionCode = 2
+        versionName = "1.0.0-snapshot.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
