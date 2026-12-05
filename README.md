@@ -1,80 +1,82 @@
+> **Languages / Idiomas:** **English** | [Español](README.es.md)
+> *This project and its documentation are available in both English and Spanish.*
+
 # Raptor Spatial Audio (Android)
 
-Procesador de audio espacial y laboratorio DSP nativo para **Android** (API 28+), desarrollado en **Kotlin** y **C++ (JNI / CMake)**.
+Native spatial audio processor and DSP lab for **Android** (API 28+), built with **Kotlin** and **C++ (JNI / CMake)**.
 
-## Caracteristicas principales
-- Servicio DSP en primer plano (`RaptorAudioService`) con soporte de inicio automatico.
-- Acceso rapido desde Ajustes Rapidos (`RaptorTileService`), gestor multimedia y widget de pantalla de inicio.
-- Laboratorio de audio, ecualizacion y utilidades locales.
+## Key Features
+- Foreground DSP service (`RaptorAudioService`) with autostart support.
+- Quick Settings tile (`RaptorTileService`), media manager, and home screen widget.
+- Local audio lab, equalizer, and offline utilities.
 
-## Instalacion oficial (APK)
-Descarga el APK firmado unicamente desde **GitHub Releases** y verifica su integridad antes de instalar:
+## Official Installation (APK)
+Download the signed APK exclusively from **GitHub Releases** and verify its integrity before installing:
 
 ```bash
 sha256sum -c SHA256SUMS.txt
 ```
 
-## Compilacion desde codigo fuente
-1. Abre el proyecto en Android Studio o compila por terminal:
+## Building from Source
+1. Open the project in Android Studio or build from the terminal:
    ```bash
    ./gradlew assembleDebug
    ```
-2. Para builds de lanzamiento firmados, crea tu propio archivo local `keystore.properties` (excluido de Git) con `storeFile`, `storePassword`, `keyAlias` y `keyPassword` y ejecuta `./gradlew assembleRelease`.
+2. For signed release builds, create your own local `keystore.properties` file (excluded from Git) with `storeFile`, `storePassword`, `keyAlias`, and `keyPassword`, then run `./gradlew assembleRelease`.
 
-## Seguridad y privacidad
-- **100% offline:** el manifiesto (`AndroidManifest.xml`) no solicita permiso `INTERNET`.
-- Cero API keys, cero tokens de IA y cero telemetria; `android:allowBackup="false"`.
-- Las llaves de firma (`.jks`, `keystore.properties`) y los `.apk` nunca se versionan en Git.
-- Consulta [SECURITY.md](SECURITY.md).
+## Security and Privacy
+- **100% offline:** `AndroidManifest.xml` does not request the `INTERNET` permission.
+- Zero API keys, zero AI tokens, zero telemetry, and `android:allowBackup="false"`.
+- Signing keys (`.jks`, `keystore.properties`) and compiled `.apk` files are never committed to Git.
+- See [SECURITY.md](SECURITY.md).
 
-## Descargo de responsabilidad y licencia
-Ajusta el volumen y la ganancia con precaucion para proteger tus oidos y audifonos. Consulta [DISCLAIMER.md](DISCLAIMER.md).
+## Disclaimer and License
+Adjust volume and gain carefully to protect your hearing and headphones. See [DISCLAIMER.md](DISCLAIMER.md).
 
-Distribuido bajo licencia **MIT** ([LICENSE](LICENSE)) - tal cual (`AS IS`), sin garantias.
+Distributed under the **MIT** License ([LICENSE](LICENSE)) — provided `AS IS`, without warranty.
 
-## Apoyar el proyecto
-Si este software te resulta util y quieres apoyar su desarrollo independiente, puedes invitar un cafe en Ko-fi:
+## Support the Project
+If you find this software useful and want to support independent development, you can buy me a coffee on Ko-fi:
 
 - **Ko-fi:** [https://ko-fi.com/huaydog19](https://ko-fi.com/huaydog19)
 
-> Las donaciones son estrictamente voluntarias y no constituyen una compra comercial, soporte garantizado ni garantia adicional (ver [DISCLAIMER.md](DISCLAIMER.md)).
+> Donations are strictly voluntary and do not constitute a commercial purchase, guaranteed support, or additional warranty (see [DISCLAIMER.md](DISCLAIMER.md)).
 
-## Capturas de pantalla
+## Screenshots
 
-Interfaz nativa offline de **Raptor Spatial Audio** en Android:
+Native offline interface of **Raptor Spatial Audio** on Android:
 
-### Captura 1
-![Raptor Spatial Audio - Captura 1](docs/screenshots/raptor-01.jpg)
+### Screenshot 1
+![Raptor Spatial Audio - Screenshot 1](docs/screenshots/raptor-01.jpg)
 
-### Captura 2
-![Raptor Spatial Audio - Captura 2](docs/screenshots/raptor-02.jpg)
+### Screenshot 2
+![Raptor Spatial Audio - Screenshot 2](docs/screenshots/raptor-02.jpg)
 
-### Captura 3
-![Raptor Spatial Audio - Captura 3](docs/screenshots/raptor-03.jpg)
+### Screenshot 3
+![Raptor Spatial Audio - Screenshot 3](docs/screenshots/raptor-03.jpg)
 
-### Captura 4
-![Raptor Spatial Audio - Captura 4](docs/screenshots/raptor-04.jpg)
+### Screenshot 4
+![Raptor Spatial Audio - Screenshot 4](docs/screenshots/raptor-04.jpg)
 
-### Captura 5
-![Raptor Spatial Audio - Captura 5](docs/screenshots/raptor-05.jpg)
+### Screenshot 5
+![Raptor Spatial Audio - Screenshot 5](docs/screenshots/raptor-05.jpg)
 
-## Privacidad y aviso de Google Play Protect
+## Privacy and Google Play Protect Notice
 
-- **100% offline y sin envio de datos:** **Raptor Spatial Audio** procesa todo localmente en el dispositivo, **no solicita el permiso `INTERNET`** y tiene configurado `android:allowBackup="false"`. No recolecta telemetria ni envia informacion a servidores externos.
-- **Codigo abierto y verificable:** todo el codigo fuente es publico bajo licencia **MIT** y cada release incluye su archivo `SHA256SUMS.txt` para comprobar la integridad exacta del APK antes de instalarlo (`sha256sum -c SHA256SUMS.txt`).
-- **Por que aparece la alerta de Google Play Protect:** al distribuirse como APK independiente fuera de Google Play Store, Android suele mostrar un bloqueo generico de proteccion por falta de historial en tienda. Es un falso positivo comun en apps independientes; cada usuario es responsable de revisar el codigo o el hash y decidir si instala la aplicacion.
-- **Como instalarlo si Play Protect lo bloquea:** verifica primero el hash SHA-256, desactiva temporalmente **Analizar apps con Play Protect** en Google Play Store, instala el APK (o usa `adb install`) y vuelve a activar Play Protect al finalizar.
+- **100% offline and zero data collection:** **Raptor Spatial Audio** runs completely locally, **does not request the `INTERNET` permission**, and sets `android:allowBackup="false"`. It sends no telemetry or data to external servers.
+- **Open source and verifiable:** All source code is publicly auditable under the **MIT** license, and every release includes `SHA256SUMS.txt` (`sha256sum -c SHA256SUMS.txt`).
+- **Why Google Play Protect flags the APK:** Because it is distributed outside Google Play Store with an independent signing key, Play Protect may display a generic blocking warning due to low store history. This is a common false positive for independent FOSS APKs; each user is responsible for reviewing the source code or checksum before installing.
+- **How to install if Play Protect blocks it:** Verify the SHA-256 hash first, temporarily disable **Scan apps with Play Protect** in Google Play Store, install the APK (or run `adb install raptor-spatial-audio-v1.0.0-snapshot.2.apk` via USB), and re-enable Play Protect right after.
 
+## DSP Family and Official Downloads
 
-## Familia DSP y descarga oficial
-
-| Proyecto | Plataforma | Enfoque | Release |
+| Project | Platform | Focus | Release |
 |---|---|---|---|
-| **T-Rex Audio Spatial** | Linux (`PipeWire`) | Completo: transparencia, temas dinamicos, multimedia y CAVA | [v1.0.0](https://github.com/huayodogo19-web/trex-audio-spatial/releases/tag/v1.0.0) |
-| **Carnotaurus Audio** | Linux (`PipeWire`) | Ligero: interfaz solida, bajo consumo, sin CAVA | [v1.0.0](https://github.com/huayodogo19-web/carnotaurus-audio/releases/tag/v1.0.0) |
-| **Raptor Spatial Audio** | Android | 100% offline, sin permiso `INTERNET`, `allowBackup=false` | [v1.0.0-snapshot.2](https://github.com/huayodogo19-web/raptor-spatial-audio/releases/tag/v1.0.0-snapshot.2) |
+| **T-Rex Audio Spatial** | Linux (`PipeWire`) | Full edition: transparency, dynamic themes, media controls, and CAVA | [v1.0.0](https://github.com/huayodogo19-web/trex-audio-spatial/releases/tag/v1.0.0) |
+| **Carnotaurus Audio** | Linux (`PipeWire`) | Lightweight: solid interface, low resource usage, no CAVA | [v1.0.0](https://github.com/huayodogo19-web/carnotaurus-audio/releases/tag/v1.0.0) |
+| **Raptor Spatial Audio** | Android | 100% offline, no `INTERNET` permission, `allowBackup=false` | [v1.0.0-snapshot.2](https://github.com/huayodogo19-web/raptor-spatial-audio/releases/tag/v1.0.0-snapshot.2) |
 
-### Verificar integridad (`SHA256SUMS.txt`)
+### Verify Integrity (`SHA256SUMS.txt`)
 
 ```bash
 sha256sum -c SHA256SUMS.txt
