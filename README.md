@@ -44,16 +44,16 @@ Si este software te resulta util y quieres apoyar su desarrollo independiente, p
 Interfaz nativa offline de **Raptor Spatial Audio** en Android:
 
 ### Captura 1
-![Raptor Spatial Audio - Captura 1](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.42 PM.jpeg)
+![Raptor Spatial Audio - Captura 1](docs/screenshots/raptor-01.jpg)
 
 ### Captura 2
-![Raptor Spatial Audio - Captura 2](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.43 PM.jpeg)
+![Raptor Spatial Audio - Captura 2](docs/screenshots/raptor-02.jpg)
 
 ### Captura 3
-![Raptor Spatial Audio - Captura 3](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.43 PM (1).jpeg)
+![Raptor Spatial Audio - Captura 3](docs/screenshots/raptor-03.jpg)
 
 ### Captura 4
-![Raptor Spatial Audio - Captura 4](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.43 PM (2).jpeg)
+![Raptor Spatial Audio - Captura 4](docs/screenshots/raptor-04.jpg)
 
 ### Captura 5
-![Raptor Spatial Audio - Captura 5](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.43 PM (3).jpeg)
+![Raptor Spatial Audio - Captura 5](docs/screenshots/raptor-05.jpg)
