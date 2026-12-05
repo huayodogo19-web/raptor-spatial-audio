@@ -38,3 +38,22 @@ Si este software te resulta util y quieres apoyar su desarrollo independiente, p
 - **Ko-fi:** [https://ko-fi.com/huaydog19](https://ko-fi.com/huaydog19)
 
 > Las donaciones son estrictamente voluntarias y no constituyen una compra comercial, soporte garantizado ni garantia adicional (ver [DISCLAIMER.md](DISCLAIMER.md)).
+
+## Capturas de pantalla
+
+Interfaz nativa offline de **Raptor Spatial Audio** en Android:
+
+### Captura 1
+![Raptor Spatial Audio - Captura 1](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.42 PM.jpeg)
+
+### Captura 2
+![Raptor Spatial Audio - Captura 2](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.43 PM.jpeg)
+
+### Captura 3
+![Raptor Spatial Audio - Captura 3](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.43 PM (1).jpeg)
+
+### Captura 4
+![Raptor Spatial Audio - Captura 4](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.43 PM (2).jpeg)
+
+### Captura 5
+![Raptor Spatial Audio - Captura 5](docs/screenshots/WhatsApp Image 2026-12-05 at 3.09.43 PM (3).jpeg)
