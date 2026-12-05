@@ -1,0 +1,173 @@
+<resources>
+    <string name="app_name">Raptor Spatial Audio</string>
+
+    <string name="status_engine_off">Motor: APAGADO</string>
+    <string name="status_engine_active">Motor: ACTIVO EN SEGUNDO PLANO</string>
+    <string name="status_engine_bypass">Motor: BYPASS A/B (Audio original)</string>
+
+    <string name="tab_console">Consola</string>
+    <string name="tab_engine">Motor</string>
+    <string name="tab_outputs">Salidas</string>
+    <string name="tab_settings">Ajustes</string>
+
+    <string name="settings_header_visual">PERSONALIZACIÓN Y GENERAL</string>
+    <string name="settings_language">IDIOMA</string>
+    <string name="settings_lang_en">English (Por defecto)</string>
+    <string name="settings_lang_es">Español</string>
+    <string name="settings_open_tutorial">Ver guía rápida (Tutorial)</string>
+    <string name="settings_amoled">Tema AMOLED (Negro puro #000000)</string>
+    <string name="settings_accent_color">COLOR DE ACENTO</string>
+    <string name="accent_green">VER</string>
+    <string name="accent_cyan">CIA</string>
+    <string name="accent_amber">AMB</string>
+    <string name="accent_red">ROJ</string>
+    <string name="accent_violet">VIO</string>
+    <string name="settings_visible_cards">TARJETAS VISIBLES</string>
+    <string name="settings_show_media">Mostrar Gestor Multimedia y Calidad</string>
+    <string name="settings_show_output">Mostrar Salida y Perfil Automático</string>
+    <string name="settings_show_presets">Mostrar Presets y Mis Perfiles</string>
+    <string name="settings_show_dynamics">Mostrar Dinámica (MBC) y Motor 2.1</string>
+
+    <string name="media_connect_permission">Conectar con tus reproductores (Activar acceso)</string>
+    <string name="media_nothing_playing">Nada reproduciéndose</string>
+    <string name="media_open_player_hint">Abre tu app de música o video</string>
+    <string name="media_header">MULTIMEDIA</string>
+    <string name="media_open_app">Abrir</string>
+    <string name="media_signal_hint">Toca el indicador para ver la ruta de señal</string>
+    <string name="media_volume_default" formatted="false">Volumen multimedia: 50%</string>
+    <string name="media_auto_app_profile">Cambiar EQ según el reproductor activo</string>
+    <string name="media_link_app">Vincular EQ a esta app</string>
+    <string name="media_quick_dock">ACCESO RÁPIDO A REPRODUCTORES</string>
+
+    <string name="tut_step_badge">PASO %1$d / %2$d</string>
+    <string name="tut_skip">Omitir</string>
+    <string name="tut_back">Atrás</string>
+    <string name="tut_next">Siguiente</string>
+    <string name="tut_finish">Empezar</string>
+
+    <string name="tut_title_1">Cabecera rápida y motor DSP</string>
+    <string name="tut_body_1">Usa ON/OFF en la barra superior para encender o apagar el motor de audio desde cualquier pestaña. Toca A/B en cualquier momento para comparar el audio procesado contra el original en tiempo real.</string>
+
+    <string name="tut_title_2">Consola y reproductor plegable</string>
+    <string name="tut_body_2">La pestaña Consola mantiene al frente los presets, la importación AutoEQ y el ecualizador de 10 bandas. Toca la barra multimedia superior o la flecha para desplegar volumen, ruta de señal y el dock de apps.</string>
+
+    <string name="tut_title_3">Motor, Dinámica y Sub 2.1</string>
+    <string name="tut_body_3">En la pestaña Motor puedes activar Auto-Preamp (evita distorsión), Auto-Loudness para volumen bajo, compresión multibanda (MBC) y el cruce Sub 2.1. Activa Modo Pro para controles manuales del limitador y MBC.</string>
+
+    <string name="tut_title_4">Salidas y permisos clave</string>
+    <string name="tut_body_4">Guarda curvas dedicadas para Bluetooth, USB o cable en Salidas para que Raptor cambie de perfil automáticamente. Activa el Acceso a notificaciones desde el reproductor para sincronizar controles y perfiles por app.</string>
+
+    <string name="presets_header">PRESETS</string>
+    <string name="preset_flat">Plano</string>
+    <string name="preset_music">Música</string>
+    <string name="preset_game">Juego</string>
+    <string name="preset_movie">Peli</string>
+    <string name="preset_save">+ Guardar perfil</string>
+    <string name="preset_my_profiles">Mis perfiles</string>
+    <string name="preset_import_autoeq">Importar AutoEQ</string>
+    <string name="preset_backup_json">Respaldo JSON</string>
+
+    <string name="eq_header">EQ 10 BANDAS (TÁCTIL) + 2.1</string>
+    <string name="eq_mode_faders">Faders</string>
+    <string name="eq_mode_list">Lista</string>
+
+    <string name="engine_enable_dsp">Activar Raptor DSP</string>
+    <string name="engine_auto_preamp">Auto-Preamp (Anti-distorsión)</string>
+    <string name="engine_preamp_default">Compensación actual: 0 dB</string>
+    <string name="engine_preamp_fmt">Compensación actual: %1$s dB</string>
+    <string name="engine_pro_mode">Modo Pro (Rack DSP Avanzado)</string>
+    <string name="engine_auto_loudness">Auto-Loudness (Compensación volumen bajo)</string>
+    <string name="engine_loudness_inactive">Fletcher-Munson: inactivo</string>
+    <string name="engine_auto_boot">Iniciar motor automáticamente al reiniciar</string>
+    <string name="engine_tone_lab">Lab. Tonos</string>
+    <string name="engine_sleep_timer">Sleep Timer</string>
+
+    <string name="dynamics_mbc_default" formatted="false">Dinámica y Aire (MBC): 0%</string>
+    <string name="dynamics_mbc_fmt">Dinámica y Aire (MBC): %1$s%%</string>
+    <string name="sub21_default" formatted="false">Motor 2.1 (Sub LFE + Crossover): 0%</string>
+    <string name="sub21_fmt">Motor 2.1 (Sub LFE + Crossover): %1$s%%</string>
+    <string name="sub21_crossover_default">Cruce: 100 Hz (Sub ≤ 80 Hz · Limpieza 130–280 Hz)</string>
+    <string name="sub21_crossover_fmt">Cruce: %1$s Hz (Sub ≤ %2$s Hz · Limpieza %3$s–%4$s Hz)</string>
+    <string name="sub21_crossover_header">FRECUENCIA DE CRUCE 2.1 (CROSSOVER)</string>
+
+    <string name="pro_header">RACK PRO · PREAMP, BALANCE Y LIMITADOR</string>
+    <string name="pro_preamp_manual_default">Preamp manual: 0 dB</string>
+    <string name="pro_preamp_manual_fmt">Preamp manual: %1$s dB</string>
+    <string name="pro_balance_center">Balance L/R: Centro (0 dB)</string>
+    <string name="pro_limiter_thresh_default">Techo del Limitador: -1.0 dB</string>
+    <string name="pro_limiter_thresh_fmt">Techo del Limitador: %1$s dB</string>
+    <string name="pro_limiter_release_default">Release del Limitador: 60 ms</string>
+    <string name="pro_limiter_release_fmt">Release del Limitador: %1$s ms</string>
+    <string name="pro_mbc_manual_switch" formatted="false">MBC Manual por Banda (anula slider %)</string>
+    <string name="pro_mbc_lows">Graves</string>
+    <string name="pro_mbc_mids">Medios</string>
+    <string name="pro_mbc_highs">Agudos</string>
+
+    <string name="output_header">SALIDA Y PERFIL AUTOMÁTICO</string>
+    <string name="output_default_speaker">Salida: Bocina del teléfono</string>
+    <string name="output_active_fmt">Salida: %1$s</string>
+    <string name="output_no_profile">Sin perfil vinculado a esta salida</string>
+    <string name="output_profile_linked">Perfil automático vinculado a esta salida</string>
+    <string name="output_auto_load">Cargar perfil al cambiar de salida</string>
+    <string name="output_save_current">Guardar para esta salida</string>
+
+    <string name="media_volume_fmt">Volumen multimedia: %1$s%%</string>
+
+    <string name="toast_backup_exported">Respaldo JSON exportado correctamente</string>
+    <string name="toast_backup_save_error">No se pudo guardar el respaldo JSON</string>
+    <string name="toast_backup_restored">Respaldo JSON restaurado</string>
+    <string name="toast_backup_invalid">Archivo JSON no válido para Raptor</string>
+    <string name="toast_backup_read_error">Error al leer el respaldo JSON</string>
+    <string name="toast_autoeq_open_error">No se pudo abrir el archivo AutoEQ</string>
+    <string name="toast_output_profile_saved">Perfil automático guardado para “%1$s”</string>
+    <string name="toast_enable_notif_access">Activa el acceso a notificaciones en Ajustes</string>
+    <string name="toast_no_active_player">No hay reproductor activo para abrir</string>
+    <string name="toast_app_profile_linked">EQ vinculado automáticamente a %1$s</string>
+    <string name="toast_play_first_to_link">Reproduce algo primero para vincular su app</string>
+    <string name="toast_no_linked_apps">Aún no tienes apps con perfil vinculado</string>
+    <string name="toast_app_profile_deleted">Perfil eliminado para %1$s</string>
+    <string name="toast_no_linked_outputs">Aún no tienes salidas con perfil automático</string>
+    <string name="toast_output_profile_deleted">Perfil automático eliminado para %1$s</string>
+    <string name="toast_enter_profile_name">Escribe un nombre para el perfil</string>
+    <string name="toast_profile_saved">Perfil “%1$s” guardado</string>
+    <string name="toast_no_saved_profiles">Aún no tienes perfiles guardados</string>
+    <string name="toast_profile_deleted">Perfil “%1$s” eliminado</string>
+    <string name="toast_profile_applied">Perfil “%1$s” aplicado</string>
+    <string name="toast_profile_read_error">No se pudo leer este perfil</string>
+
+    <string name="dialog_signal_path_title">Ruta de Señal · %1$s</string>
+    <string name="dialog_linked_apps_title">Reproductores con EQ automático</string>
+    <string name="dialog_delete_app_profile_msg">¿Eliminar el perfil automático vinculado a %1$s?</string>
+    <string name="dialog_linked_outputs_title">Salidas con perfil automático</string>
+    <string name="dialog_delete_output_profile_msg">¿Quieres eliminar el perfil automático vinculado a esta salida?</string>
+    <string name="dialog_save_profile_title">Guardar perfil actual</string>
+    <string name="dialog_save_profile_msg">Guarda tus 10 bandas, MBC, Motor 2.1 y cruce (%1$s Hz):</string>
+    <string name="dialog_load_profile_title">Cargar perfil guardado</string>
+    <string name="dialog_delete_profile_title">Elige el perfil a eliminar</string>
+    <string name="dialog_import_autoeq_title">Importar calibración AutoEQ</string>
+    <string name="dialog_paste_autoeq_title">Pegar perfil AutoEQ</string>
+    <string name="dialog_backup_title">Respaldo de Raptor Spatial Audio</string>
+
+    <string name="widget_tap_to_open">Toca para abrir la consola</string>
+    <string name="notif_channel_name">Raptor DSP activo</string>
+    <string name="notif_channel_desc">Mantiene activo el motor DSP en segundo plano</string>
+    <string name="notif_state_bypass">BYPASS (Original)</string>
+    <string name="notif_state_active">DSP Activo</string>
+    <string name="tile_off">Apagado</string>
+    <string name="tile_bypass">Bypass A/B</string>
+    <string name="tile_active">Activo</string>
+    <string name="output_speaker">Bocina del teléfono</string>
+    <string name="output_wired">Audífonos con cable</string>
+    <string name="output_usb_generic">Audio USB</string>
+
+    <string name="media_link_app_fmt">Vincular EQ a %1$s</string>
+    <string name="engine_loudness_active_fmt">Fletcher-Munson: compensando +%1$s%% (vol. %2$s%%)</string>
+    <string name="engine_loudness_standby_fmt">Fletcher-Munson: en espera (vol. %1$s%% — actúa bajo 45%%)</string>
+    <string name="pro_preamp_manual_locked">Preamp manual: bloqueado (apaga Auto-Preamp)</string>
+    <string name="dynamics_mbc_pro_controlled">Dinámica y Aire (MBC): Controlado en Modo Pro</string>
+    <string name="pro_balance_left_fmt">Balance L/R: Izq %1$s dB</string>
+    <string name="pro_balance_right_fmt">Balance L/R: Der %1$s dB</string>
+</resources>
+
+
+
