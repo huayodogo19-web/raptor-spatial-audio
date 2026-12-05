@@ -167,6 +167,12 @@
     <string name="dynamics_mbc_pro_controlled">Dinámica y Aire (MBC): Controlado en Modo Pro</string>
     <string name="pro_balance_left_fmt">Balance L/R: Izq %1$s dB</string>
     <string name="pro_balance_right_fmt">Balance L/R: Der %1$s dB</string>
+    <string name="about_title">Acerca de Raptor Spatial Audio</string>
+    <string name="about_badge">MIT · 100% Offline</string>
+    <string name="about_desc">Motor DSP local en Android sin API keys, sin tokens de IA y sin permiso INTERNET. Distribuido tal cual (AS IS) bajo licencia MIT. Regula el volumen y preamp con precaucion.</string>
+    <string name="about_kofi_btn">Apoyar en Ko-fi</string>
+    <string name="about_repo_btn">Codigo (GitHub)</string>
+    <string name="about_disclaimer">Las donaciones en Ko-fi son voluntarias y no constituyen compra comercial ni garantia adicional.</string>
 </resources>
 
 

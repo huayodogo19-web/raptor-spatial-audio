@@ -591,6 +591,30 @@ class MainActivity : AppCompatActivity() {
         binding.btnAbrirTutorial.setOnClickListener {
             RaptorTutorial.mostrar(this, Color.parseColor(colorAcentoHex), temaAmoled)
         }
+        binding.btnAcercaKofi.setOnClickListener {
+            try {
+                startActivity(
+                    android.content.Intent(
+                        android.content.Intent.ACTION_VIEW,
+                        android.net.Uri.parse("https://ko-fi.com/huaydog19")
+                    )
+                )
+            } catch (_: Exception) {
+                android.widget.Toast.makeText(this, "https://ko-fi.com/huaydog19", android.widget.Toast.LENGTH_SHORT).show()
+            }
+        }
+        binding.btnAcercaGithub.setOnClickListener {
+            try {
+                startActivity(
+                    android.content.Intent(
+                        android.content.Intent.ACTION_VIEW,
+                        android.net.Uri.parse("https://github.com/huayodogo19-web/raptor-spatial-audio")
+                    )
+                )
+            } catch (_: Exception) {
+                android.widget.Toast.makeText(this, "https://github.com/huayodogo19-web/raptor-spatial-audio", android.widget.Toast.LENGTH_SHORT).show()
+            }
+        }
         if (!cambiandoIdiomaInicial && !RaptorTutorial.yaFueVisto(this)) {
             binding.rootContainer.post {
                 if (!isFinishing && !isDestroyed) {
