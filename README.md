@@ -60,7 +60,8 @@ Interfaz nativa offline de **Raptor Spatial Audio** en Android:
 
 ## Privacidad y aviso de Google Play Protect
 
-- **No es malware ni envia datos:** **Raptor Spatial Audio** funciona 100% en local, **no solicita el permiso `INTERNET`** y usa `android:allowBackup="false"`. No hay envio de datos a servidores externos ni telemetria.
-- **Codigo abierto y verificable:** el codigo fuente esta disponible bajo licencia **MIT** y cada release incluye su archivo `SHA256SUMS.txt` para validar la integridad del APK.
-- **Aviso de Google Play Protect:** al distribuirse como APK fuera de Google Play Store, Android y Play Protect pueden mostrar una advertencia generica de bloqueo o riesgo al instalarlo. Es un comportamiento habitual en APKs independientes; cada usuario es responsable de revisar el codigo/hash y decidir si desea instalarlo.
+- **100% offline y sin envio de datos:** **Raptor Spatial Audio** procesa todo localmente en el dispositivo, **no solicita el permiso `INTERNET`** y tiene configurado `android:allowBackup="false"`. No recolecta telemetria ni envia informacion a servidores externos.
+- **Codigo abierto y verificable:** todo el codigo fuente es publico bajo licencia **MIT** y cada release incluye su archivo `SHA256SUMS.txt` para comprobar la integridad exacta del APK antes de instalarlo (`sha256sum -c SHA256SUMS.txt`).
+- **Por que aparece la alerta de Google Play Protect:** al distribuirse como APK independiente fuera de Google Play Store, Android suele mostrar un bloqueo generico de proteccion por falta de historial en tienda. Es un falso positivo comun en apps independientes; cada usuario es responsable de revisar el codigo o el hash y decidir si instala la aplicacion.
+- **Como instalarlo si Play Protect lo bloquea:** verifica primero el hash SHA-256, desactiva temporalmente **Analizar apps con Play Protect** en Google Play Store, instala el APK (o usa `adb install`) y vuelve a activar Play Protect al finalizar.
 
