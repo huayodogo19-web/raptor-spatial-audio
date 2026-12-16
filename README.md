@@ -72,8 +72,8 @@ Native offline interface of **Raptor Spatial Audio** on Android:
 
 | Project | Platform | Focus | Release |
 |---|---|---|---|
-| **T-Rex Audio Spatial** | Linux (`PipeWire`) | Full edition: transparency, dynamic themes, media controls, and CAVA | [v1.0.0](https://github.com/huayodogo19-web/trex-audio-spatial/releases/tag/v1.0.0) |
-| **Carnotaurus Audio** | Linux (`PipeWire`) | Lightweight: solid interface, low resource usage, no CAVA | [v1.0.0](https://github.com/huayodogo19-web/carnotaurus-audio/releases/tag/v1.0.0) |
+| **T-Rex Audio Spatial** | Linux (`PipeWire`) | Full edition: lock-free `rtrb` DSP, XTC/Monitor, Night Mode, dynamic themes, media controls, and CAVA | [v2.0.0](https://github.com/huayodogo19-web/trex-audio-spatial/releases/tag/v2.0.0) |
+| **Carnotaurus Audio** | Linux (`PipeWire`) + Windows Portable | Lightweight: solid UI, low resource usage, no CAVA, plus portable `.exe` preview for Windows | [v1.2.0](https://github.com/huayodogo19-web/carnotaurus-audio/releases/tag/v1.2.0) |
 | **Raptor Spatial Audio** | Android | 100% offline, no `INTERNET` permission, `allowBackup=false` | [v1.0.0-snapshot.2](https://github.com/huayodogo19-web/raptor-spatial-audio/releases/tag/v1.0.0-snapshot.2) |
 
 ### Verify Integrity (`SHA256SUMS.txt`)
