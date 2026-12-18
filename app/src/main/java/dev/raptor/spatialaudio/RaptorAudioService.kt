@@ -74,7 +74,7 @@ object RaptorEngine {
     private var audioManager: AudioManager? = null
     private var callbackRegistrado = false
     private var ignorarPrimerEvento = true
-    private val mainHandler = Handler(Looper.getMainLooper())
+    private val mainHandler by lazy { Handler(Looper.getMainLooper()) }
 
     private var dspEngine: DynamicsProcessing? = null
 
