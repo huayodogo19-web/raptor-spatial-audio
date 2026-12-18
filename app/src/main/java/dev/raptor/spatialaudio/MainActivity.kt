@@ -603,6 +603,20 @@ class MainActivity : AppCompatActivity() {
                 android.widget.Toast.makeText(this, "https://ko-fi.com/huaydog19", android.widget.Toast.LENGTH_SHORT).show()
             }
         }
+        binding.btnBuscarActualizaciones.text = getString(R.string.about_check_updates_fmt, BuildConfig.VERSION_NAME)
+        binding.btnBuscarActualizaciones.setOnClickListener {
+            val releasesUrl = "https://github.com/huayodogo19-web/raptor-spatial-audio/releases/latest"
+            try {
+                startActivity(
+                    android.content.Intent(
+                        android.content.Intent.ACTION_VIEW,
+                        android.net.Uri.parse(releasesUrl)
+                    )
+                )
+            } catch (_: Exception) {
+                android.widget.Toast.makeText(this, releasesUrl, android.widget.Toast.LENGTH_SHORT).show()
+            }
+        }
         binding.btnAcercaGithub.setOnClickListener {
             try {
                 startActivity(

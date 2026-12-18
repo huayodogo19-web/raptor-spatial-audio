@@ -1388,6 +1388,17 @@
                     android:textSize="12sp" />
             </LinearLayout>
 
+            <Button
+                android:id="@+id/btnBuscarActualizaciones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#21262D"
+                android:text="@string/about_check_updates_btn"
+                android:textAllCaps="false"
+                android:textColor="#F0F6FC"
+                android:textSize="12sp" />
+
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
